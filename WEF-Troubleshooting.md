@@ -3,4 +3,4 @@ Every once in a while WEF will just get stupid and die. The service will be runn
 So, to try to at least detect it for now, we have a watcher set up to send alerts if it finds any of these events in the last 4 hours.
 
 Once we get the alert, go to the problem server and retry the subscription with:
-wecutil.exe rs [subscription_name_here]
+`wecutil.exe rs [subscription_name_here]`
