@@ -88,7 +88,7 @@ Things that are interesting in here (from the bottom up):
 
 
 There are also variations in the yaml file, sending events over directly to Kafka and tuning up all the settings:
-
+```xml
 winlogbeat.event_logs:
   - name: Application
     ignore_older: 4h
@@ -122,3 +122,4 @@ output.kafka:
   required_acks: 1
   compression: gzip
   max_message_bytes: 1000000
+```
