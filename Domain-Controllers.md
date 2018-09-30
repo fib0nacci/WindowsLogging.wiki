@@ -79,11 +79,12 @@ Domain controllers get their subscription from azurebox1. A copy of this XML fil
  <AllowedSourceNonDomainComputers></AllowedSourceNonDomainComputers>
  <AllowedSourceDomainComputers>O:NSG:NSD:(A;;GA;;;DD)</AllowedSourceDomainComputers>
 </Subscription>
+```
 Things that are interesting in here (from the bottom up):
 
-AllowedSourceDomainComputers: the string allows domain controllers (DD) to event to this policy
-QueryList: has the queries whose results will be forwarded
-ConfigurationMode>MinLatency: means it will use as much bandwidth as necessary to forward the events.
+* AllowedSourceDomainComputers: the string allows domain controllers (DD) to event to this policy
+* QueryList: has the queries whose results will be forwarded
+* ConfigurationMode>MinLatency: means it will use as much bandwidth as necessary to forward the events.
 
 
 There are also variations in the yaml file, sending events over directly to Kafka and tuning up all the settings:
@@ -121,4 +122,3 @@ output.kafka:
   required_acks: 1
   compression: gzip
   max_message_bytes: 1000000
-```
