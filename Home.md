@@ -16,9 +16,3 @@ Microsoft seems to have taken some ideas from Syslog and maybe have made things 
 * adsecurity.org's BlackHat 2018 presentation on AD security, including noteworthy event IDs: https://adsecurity.org/wp-content/uploads/2018/08/us-18-Metcalf-From-Workstation-To-Domain-Admin-Why-Secure-Administration-Isnt-Secure-Final.pdf
 * FireEye article about PowerShell logging - https://www.fireeye.com/blog/threat-research/2016/02/greater_visibilityt.html
 * Black Hills Information Security article on PowerShell logging for the Blue Team - https://www.blackhillsinfosec.com/powershell-logging-blue-team/
-
-What's where:
-
-azumsmgds001p	DomainControllerWEC	Domain Controller logs
-azumsmgds002p	serversWEC	        server logs
-azumsmgds003p	ClientComputersWEC	non-server computer logs
