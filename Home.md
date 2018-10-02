@@ -1,6 +1,6 @@
 The following is a sanitized guide (system identifiers removed to protect the legally bound) that was created to document some adventures in Windows event forwarding. Hopefully you will find it useful.
 
-## Windows Event Forwarding
+## Introduction
 
 Microsoft seems to have taken some ideas from Syslog and maybe have made things better. They developed an eventing service managed via GPO and Event Subscriptions. In our implementation, we deployed three source-initiated subscriptions and deployed them on three Azure servers. Before we get into details, here are some recommended readings:
 
@@ -16,3 +16,8 @@ Microsoft seems to have taken some ideas from Syslog and maybe have made things 
 * adsecurity.org's BlackHat 2018 presentation on AD security, including noteworthy event IDs: https://adsecurity.org/wp-content/uploads/2018/08/us-18-Metcalf-From-Workstation-To-Domain-Admin-Why-Secure-Administration-Isnt-Secure-Final.pdf
 * FireEye article about PowerShell logging - https://www.fireeye.com/blog/threat-research/2016/02/greater_visibilityt.html
 * Black Hills Information Security article on PowerShell logging for the Blue Team - https://www.blackhillsinfosec.com/powershell-logging-blue-team/
+
+## Our Setup
+For the setup we'll be describing here, we reference a Windows server/client environment with multiple domain controllers. Our Active Directory environment has been implemented such that client computers, windows servers, and domain controllers are all in their own organizational units. This will become important later when dealing with group policy configuration.
+
+For reference, domain controllers will be talking with an event collector called **azurebox1**, the Windows server collector will be talking to **azurebox2**, and Windows clients.will be talking to **azurebox3**.
