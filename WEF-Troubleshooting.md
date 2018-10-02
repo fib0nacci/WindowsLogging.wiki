@@ -5,3 +5,5 @@ So, to try to at least detect the failure, we have a watcher set up to send aler
 Once we get the alert, go to the problem server and retry the subscription with:
 
 `wecutil.exe rs [subscription_name_here]`
+
+You may find that retrying the subscription either takes a very long time to restart the subscription, or it may never restart. In this situation, it may be best to simply reboot the collector altogether.
