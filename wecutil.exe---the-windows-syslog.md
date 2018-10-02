@@ -45,7 +45,7 @@ TimeCreated Id LevelDisplayName Message
 4/20/2018 3:41:04 PM 4624 Information An account was successfully logged on....
 ```
 Another useful utility is **wevtutil.exe**. You can use it to check out both the permissions and the details for the different files.
-
+```
 [azurebox1]: PS C:\Users\secadmin\Documents> wevtutil.exe gl forwardedevents
 name: forwardedevents
 enabled: true
@@ -70,9 +70,10 @@ fileSize: 42949677056
 attributes: 32
 numberOfLogRecords: 11439257
 oldestRecordNumber: 890548010
-
+```
 Check out the lastWriteTime - if you fear stuff isn't working, the last write time in UTC will show you when the sources last sent logs.
 
 Lastly, you can use the wevtutil.exe utility to change the size of the log files:
-
+```
 [azurebox1]: PS C:\Users\secadmin\Documents> wevtutil.exe sl ForwardedEvents /ms:42949672960
+```
