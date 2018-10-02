@@ -111,7 +111,10 @@ queue.mem:
  
 output.kafka:
   # initial brokers for reading cluster metadata
-  hosts: ["wn0-kafka.nrlrkjlth2germlly0wqys5spg.gx.internal.cloudapp.net:9092","wn1-kafka.nrlrkjlth2germlly0wqys5spg.gx.internal.cloudapp.net:9092","wn2-kafka.nrlrkjlth2germlly0wqys5spg.gx.internal.cloudapp.net:9092","wn3-kafka.nrlrkjlth2germlly0wqys5spg.gx.internal.cloudapp.net:9092"]
+  hosts: ["XXXX,
+XXXX,
+XXXX,
+XXXX]
  
   # message topic selection + partitioning
   topic: windows_inbound
