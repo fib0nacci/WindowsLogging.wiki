@@ -22,3 +22,5 @@ Microsoft seems to have taken some ideas from Syslog and maybe have made things 
 For the setup we'll be describing here, we reference a Windows server/client environment with multiple domain controllers. Our Active Directory environment has been implemented such that client computers, windows servers, and domain controllers are each in their own organizational units. This will become important later when dealing with group policy configuration.
 
 For reference, domain controllers will be talking with an event collector called **azurebox1**, the Windows server collector will be talking to **azurebox2**, and Windows clients.will be talking to **azurebox3**.
+
+![](https://github.com/fib0nacci/WindowsLogging/blob/master/images/WEF1.png)
