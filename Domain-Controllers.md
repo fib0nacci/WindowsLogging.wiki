@@ -1,4 +1,4 @@
-Domain controllers get their subscription from azurebox1. A copy of this XML file is available on the system at E:\opt\domainControllers-simpler.xml. The subscription XML looks like this
+Domain controllers get their subscription from azurebox1. The subscription XML looks like this
 
 ```xml
 <Subscription xmlns="http://schemas.microsoft.com/2006/03/windows/events/subscription">
