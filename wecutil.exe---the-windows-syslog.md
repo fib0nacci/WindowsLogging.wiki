@@ -14,7 +14,7 @@ In order to modify the subscription, we need to delete and recreate - but we won
 Lastly, let's look at some additional general knowledge.
 
 Sometimes you might fear something is not running right, you can also use the **Get-WinEvent** cmdlet to check out what is in the forwarded events.
-
+```
 [azurebox1]: PS C:\Users\secadmin\Documents> Get-WinEvent -LogName forwardedevents -MaxEvents 10
 
 ProviderName: Microsoft-Windows-Security-Auditing
@@ -43,10 +43,10 @@ TimeCreated Id LevelDisplayName Message
 ----------- -- ---------------- -------
 4/20/2018 3:41:04 PM 4634 Information An account was logged off....
 4/20/2018 3:41:04 PM 4624 Information An account was successfully logged on....
-
+```
 Another useful utility is **wevtutil.exe**. You can use it to check out both the permissions and the details for the different files.
 
-[azurebox1]: PS C:\Users\xadmpoputp\Documents> wevtutil.exe gl forwardedevents
+[azurebox1]: PS C:\Users\secadmin\Documents> wevtutil.exe gl forwardedevents
 name: forwardedevents
 enabled: true
 type: Operational
