@@ -1,1 +1,0 @@
-The client computers (non-servers) will log to azurebox3. They are using the regular workstation XML from the Windows Intrusion Detection blog with a custom delivery mode and some additional events recommended by adsecurity.org.
