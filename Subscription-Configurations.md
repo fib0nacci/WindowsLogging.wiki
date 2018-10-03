@@ -6,3 +6,6 @@ The non-domain controller windows servers will forward their logs to azurebox2. 
 
 ## Domain Controllers
 Domain controllers get their subscription from azurebox1. Our domain controller subscription is configured for minimum latency.
+
+
+For more about latency configuration options, read Palantir's blog entry here: https://medium.com/@palantir/windows-event-forwarding-for-network-defense-cb208d5ff86f.
