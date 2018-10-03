@@ -22,6 +22,7 @@ Search for events containing the string "admin" in the ForwardedEvents log:​
 
 
 Pull all errors (level=2) from forwarded events:​
+
 ```PS C:\> Get-WinEvent -FilterHashtable @{Logname="ForwardedEvents"; level=2}​```
 
 
