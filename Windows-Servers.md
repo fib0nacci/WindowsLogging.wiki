@@ -1,2 +1,0 @@
-The non-domain controller windows servers will forward their logs to azurebox2. XML is pretty much the same as the recommended XML from the Microsoft intrusion detection blog.
-Check out the XML in the code repo
