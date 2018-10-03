@@ -1,1 +1,0 @@
-Domain controllers get their subscription from azurebox1.
