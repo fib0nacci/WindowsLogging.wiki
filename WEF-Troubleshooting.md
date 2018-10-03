@@ -6,4 +6,4 @@ Once we get the alert, go to the problem server and retry the subscription with:
 
 `wecutil.exe rs [subscription_name_here]`
 
-You may find that retrying the subscription either takes a very long time to restart the subscription, or it may never restart. In this situation, it may be best to simply reboot the collector altogether.
+You may find that retrying the subscription either takes a very long time to restart the subscription, or it may never restart. In this situation, it may be best to restart the Windows Event Collector service or simply reboot the collector altogether.
