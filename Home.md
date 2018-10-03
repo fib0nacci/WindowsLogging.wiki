@@ -17,6 +17,7 @@ Microsoft seems to have taken some ideas from Syslog and maybe have made things 
 * FireEye article about PowerShell logging - https://www.fireeye.com/blog/threat-research/2016/02/greater_visibilityt.html
 * Black Hills Information Security article on PowerShell logging for the Blue Team - https://www.blackhillsinfosec.com/powershell-logging-blue-team/
 * SANS PowerShell Get-WinEvent cheat sheet - https://wiki.sans.blue/#!Tools/Get-WinEvent.md
+* Chad Tilbury presentation at SANS Network Security: https://www.dropbox.com/s/9nqw3m2csh1cmu3/Investigating_WMI_Attacks_Tilbury.pdf?dl=0
 
 ## Our Setup
 For the setup we'll be describing here, we reference a Windows server/client environment with multiple domain controllers. Our Active Directory environment has been implemented such that client computers, windows servers, and domain controllers are each in their own organizational units. This will become important later when dealing with [group policy configuration](https://github.com/fib0nacci/WindowsLogging/wiki/Group-Policy-Configuration).
