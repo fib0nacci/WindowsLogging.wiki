@@ -32,7 +32,7 @@ Find all events with ID 4104:
 
 Search for events containing "admin":
 
-**message:*admin***
+**message:*admin* **
 
 Find out if event logs have been cleared:
 
